@@ -15,7 +15,7 @@ device.clear()
 
 # Draw something
 with canvas(device) as draw:
-    draw.text((20, 20), "checking this shit again", fill="white")
+    draw.text((20, 20), "asdfasdfasdf", fill="white")
     draw.text((25, 35), "ts working?", fill="white")
 
 time.sleep(5)
